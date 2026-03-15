@@ -1,4 +1,4 @@
-import Trainer from "./chess-opening-trainer-v2";
+import Trainer from "./components/Trainer";
 
 function App() {
   return <Trainer />;
